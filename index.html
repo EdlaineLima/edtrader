@@ -131,5 +131,10 @@ footer strong{display:block;margin-bottom:6px;font:600 .9rem Unbounded,sans-seri
 
 <footer><strong>ED TRADER</strong>Operar no mercado financeiro envolve risco.<br>2026. Todos os direitos reservados.</footer>
 </main>
+<script>
+/* Repassa a origem da visita (utm_*, fbclid, gclid) do link da bio para o cartão do indicador; de lá ela segue até o checkout. */
+(()=>{const q=new URLSearchParams(location.search),a=document.querySelector('a.ind');if(!a)return;const u=new URL(a.href);
+for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])if(q.get(k))u.searchParams.set(k,q.get(k));a.href=u})();
+</script>
 </body>
 </html>
